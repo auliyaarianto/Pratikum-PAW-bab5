@@ -1,0 +1,2 @@
+Ini adalah baris pertama dari data teks.
+Ini adalah baris kedua dari data teks.

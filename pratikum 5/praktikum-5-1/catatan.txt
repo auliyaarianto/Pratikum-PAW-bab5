@@ -1,0 +1,2 @@
+Ini adalah data baru yang ditulis menggunakan file_put_contents.
+Ini adalah data tambahan yang di-append menggunakan fwrite.
